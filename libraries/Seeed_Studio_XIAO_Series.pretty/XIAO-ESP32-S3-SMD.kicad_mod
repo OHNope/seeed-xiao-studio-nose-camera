@@ -59,14 +59,14 @@
 			(width 0.1)
 			(type solid)
 		)
-		(layer "F.SilkS")
+		(layer "F.Fab")
 		(uuid "ff307716-4fa3-42e9-a10c-80d789aefacb")
 	)
 	(fp_line
 		(start 1.905 -0.082)
 		(end 15.875 -0.082)
 		(stroke
-			(width 0.1)
+			(width 0.15)
 			(type solid)
 		)
 		(layer "F.SilkS")
@@ -76,7 +76,7 @@
 		(start 4.395 -21.037)
 		(end 4.398728 -22.047272)
 		(stroke
-			(width 0.127)
+			(width 0.15)
 			(type solid)
 		)
 		(layer "F.SilkS")
@@ -86,7 +86,7 @@
 		(start 4.898728 -22.547)
 		(end 12.894 -22.547)
 		(stroke
-			(width 0.127)
+			(width 0.15)
 			(type solid)
 		)
 		(layer "F.SilkS")
@@ -96,7 +96,7 @@
 		(start 13.394 -22.047)
 		(end 13.394 -21.037)
 		(stroke
-			(width 0.127)
+			(width 0.15)
 			(type solid)
 		)
 		(layer "F.SilkS")
@@ -106,7 +106,7 @@
 		(start 15.875 -21.037)
 		(end 1.905 -21.037)
 		(stroke
-			(width 0.1)
+			(width 0.15)
 			(type solid)
 		)
 		(layer "F.SilkS")
@@ -119,7 +119,7 @@
 			(width 0.1)
 			(type solid)
 		)
-		(layer "F.SilkS")
+		(layer "F.Fab")
 		(uuid "6d153ff5-61c6-4c5f-abb2-e820233eb6ce")
 	)
 	(fp_arc
@@ -130,7 +130,7 @@
 			(width 0.1)
 			(type solid)
 		)
-		(layer "F.SilkS")
+		(layer "F.Fab")
 		(uuid "1f7e98c5-3fae-4af4-b104-7d9421194451")
 	)
 	(fp_arc
@@ -141,7 +141,7 @@
 			(width 0.1)
 			(type solid)
 		)
-		(layer "F.SilkS")
+		(layer "F.Fab")
 		(uuid "361cefd6-1f74-4d03-b8fb-945df2497bd7")
 	)
 	(fp_arc
@@ -149,7 +149,7 @@
 		(mid 4.545272 -22.40064)
 		(end 4.898728 -22.547)
 		(stroke
-			(width 0.127)
+			(width 0.15)
 			(type default)
 		)
 		(layer "F.SilkS")
@@ -160,7 +160,7 @@
 		(mid 13.247553 -22.400553)
 		(end 13.394 -22.047)
 		(stroke
-			(width 0.127)
+			(width 0.15)
 			(type default)
 		)
 		(layer "F.SilkS")
@@ -174,7 +174,7 @@
 			(width 0.1)
 			(type solid)
 		)
-		(layer "F.SilkS")
+		(layer "F.Fab")
 		(uuid "a62da9e7-120f-407c-b807-35491d3ccf4e")
 	)
 	(fp_arc
@@ -185,7 +185,7 @@
 			(width 0.1)
 			(type solid)
 		)
-		(layer "F.SilkS")
+		(layer "F.Fab")
 		(uuid "d5e7a269-ed97-43cd-a64a-a15291228abd")
 	)
 	(fp_circle
