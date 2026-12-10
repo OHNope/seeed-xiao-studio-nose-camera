@@ -27,14 +27,15 @@ J1 is a 3-pin 2.54 mm debug header (`TRIGGER_IN_EXT`, GND, `STATUS_OUT`). It is 
 
 - 72 × 72 mm square board.
 - Four 4 mm mounting holes H1–H4 in the corners, hole centres 4 mm from each edge (64 mm pitch, C-109J).
+- Copper on both faces clears a 9 mm OD washer by at least 0.25 mm radially. Allow 0.5 mm of washer overhang at each adjacent board edge when checking enclosure clearance.
 - J4 (power) on the left edge, J3 (CAN) on the top edge, both side-entry with the opening at the board edge; U2 next to J3.
 
 ## Design notes
 
 - SELFY sits at the end of the CAN bus, so R5 (120 Ω) is fitted. The far end of the bus also needs 120 Ω; with power off, CANH–CANL should measure about 60 Ω across the complete bus.
 - J3 carries GND alongside CANH/CANL so the CAN return path stays in the same cable, even though GND is also common through POWER.
-- D3 keeps USB 5V from flowing into POWER, and its drop keeps J4 below USB VBUS so J4 does not push current into the USB host when both are connected.
-- U2 VDD is on `5V_IN`, ahead of D3: the MCP2562 needs VDD ≥ 4.5 V, and the ~0.35 V Schottky drop would leave too little margin below a 5 V POWER rail. CAN therefore runs only while POWER feeds J4; on USB alone the rest of the stack is unpowered anyway. VIO on `+3.3V` matches the ESP32-S3 I/O levels.
+- D3 blocks current from XIAO VBUS back into POWER. The XIAO 5V pin shares USB VBUS. If J4 minus the actual diode drop exceeds the host VBUS voltage, POWER can feed the host. Use USB alone for module debugging, or isolate the host's VBUS when using USB data with J4 powered. [Seeed XIAO power pins](https://wiki.seeedstudio.com/xiao_esp32s3_getting_started/#power-pins)
+- J4 feeds U2 VDD directly, ahead of D3. POWER must deliver 4.5–5.5 V at U2 with the correct polarity. USB power alone leaves CAN inactive. U2 VIO uses the XIAO 3.3 V rail. [MCP2562 data sheet](https://ww1.microchip.com/downloads/aemDocuments/documents/OTH/ProductDocuments/DataSheets/20005167C.pdf)
 - The debug trigger is assumed to be wired 3.3 V CMOS, active high, with a shared ground.
 - Firmware is expected to latch recording on the trigger rising edge and continue recording after the trigger is deasserted.
 - D0/D1/D4/D5 assignments are provisional recommendations and must be checked against the exact Seeed XIAO ESP32-S3 Sense hardware revision before flight use.
