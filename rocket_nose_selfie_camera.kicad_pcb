@@ -31505,6 +31505,97 @@
 			)
 		)
 	)
+	(gr_text "GND"
+		(at 133 77.8 0)
+		(layer "F.SilkS")
+		(uuid "6de633b2-9125-46a6-a5fc-8fe7b3176f66")
+		(effects
+			(font
+				(size 1 0.7)
+				(thickness 0.15)
+			)
+		)
+	)
+	(gr_text "C_L"
+		(at 135.5 77.8 0)
+		(layer "F.SilkS")
+		(uuid "d215f325-cc98-4e8e-9ef7-2e2104bea2ee")
+		(effects
+			(font
+				(size 1 0.7)
+				(thickness 0.15)
+			)
+		)
+	)
+	(gr_text "C_H"
+		(at 138 77.8 0)
+		(layer "F.SilkS")
+		(uuid "e55b7172-66d2-4db2-8e40-a1caeae127f1")
+		(effects
+			(font
+				(size 1 0.7)
+				(thickness 0.15)
+			)
+		)
+	)
+	(gr_text "CAN (XH)"
+		(at 141.3 74.9 0)
+		(layer "F.SilkS")
+		(uuid "997caa30-7a02-4875-9ed4-18c6ace72895")
+		(effects
+			(font
+				(size 1 1)
+				(thickness 0.15)
+			)
+			(justify left)
+		)
+	)
+	(gr_text "5V"
+		(at 107 119 0)
+		(layer "F.SilkS")
+		(uuid "4412aa77-bdaf-4159-82db-cc75af53fbf0")
+		(effects
+			(font
+				(size 1 1)
+				(thickness 0.15)
+			)
+			(justify left)
+		)
+	)
+	(gr_text "GND"
+		(at 107 122.96 0)
+		(layer "F.SilkS")
+		(uuid "be4baeb0-efc8-4666-af7c-8cf8bb027c5f")
+		(effects
+			(font
+				(size 1 1)
+				(thickness 0.15)
+			)
+			(justify left)
+		)
+	)
+	(gr_text "C109"
+		(at 113 71.1 0)
+		(layer "F.SilkS")
+		(uuid "b264dc81-59a4-4b2f-83d2-445314f8b0c1")
+		(effects
+			(font
+				(size 2 2)
+				(thickness 0.3)
+			)
+		)
+	)
+	(gr_text "SHA HIROYASU"
+		(at 113 75.45 0)
+		(layer "F.SilkS")
+		(uuid "5528bf4d-6dea-4cca-8019-f07612a48781")
+		(effects
+			(font
+				(size 1.5 1.5)
+				(thickness 0.25)
+			)
+		)
+	)
 	(gr_arc
 		(start 90 66)
 		(mid 90.292893 65.292893)
